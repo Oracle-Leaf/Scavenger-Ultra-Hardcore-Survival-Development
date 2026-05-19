@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "eat_ascension": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:white_dye",
+          "predicates": {
+            "minecraft:custom_data": "{uhc_item:\"ascension\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "uhc:spell_ascension"
+  }
+}

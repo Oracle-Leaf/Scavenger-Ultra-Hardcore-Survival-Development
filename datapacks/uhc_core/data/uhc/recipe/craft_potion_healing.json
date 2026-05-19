@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:potion", "minecraft:glistering_melon_slice"],
+  "result": {
+    "id": "minecraft:potion",
+    "components": { "minecraft:potion_contents": { "potion": "minecraft:healing" } }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:azalea"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:thorns": 2
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:thorns",
+          "lvl": 2
+        }
+      }
+    }
+  }
+}

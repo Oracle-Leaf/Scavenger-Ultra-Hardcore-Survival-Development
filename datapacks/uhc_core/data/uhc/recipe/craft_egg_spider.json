@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:diamond", "minecraft:diamond", "minecraft:diamond", "minecraft:diamond",
+    "gold_ingot", "gold_ingot", "gold_ingot", "gold_ingot",
+    "crying_obsidian"
+  ],
+  "result": { "id": "minecraft:netherite_ingot", "count": 1 }
+}

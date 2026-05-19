@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " ##",
+    " Y#",
+    "D  "
+  ],
+  "key": {
+    "#": "minecraft:iron_block",
+    "Y": "minecraft:heart_of_the_sea",
+    "D": "minecraft:diamond_block"
+  },
+  "result": { "id": "minecraft:trident", "count": 1 }
+}

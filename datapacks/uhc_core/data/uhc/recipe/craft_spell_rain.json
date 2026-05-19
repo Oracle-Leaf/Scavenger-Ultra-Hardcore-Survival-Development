@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SCS",
+    "C B",
+    "SCS"
+  ],
+  "key": {
+    "S": "minecraft:prismarine_shard",
+    "C": "minecraft:prismarine_crystals",
+    "B": "minecraft:experience_bottle"
+  },
+  "result": {
+    "id": "minecraft:blue_dye",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "uhc_item": "rain_prayer"
+      },
+      "minecraft:item_name": "{\"text\":\"求雨\",\"color\":\"blue\",\"italic\":false}",
+      "minecraft:lore": [
+        "{\"text\":\"使用后召唤雷暴天气\",\"color\":\"gray\"}"
+      ]
+    }
+  }
+}

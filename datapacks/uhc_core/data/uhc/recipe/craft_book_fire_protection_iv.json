@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:blue_ice",
+    "minecraft:blue_ice",
+    "minecraft:blue_ice",
+    "minecraft:blue_ice",
+    "minecraft:blue_ice",
+    "minecraft:blue_ice",
+    "minecraft:resin_clump",
+    "minecraft:resin_clump"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:fire_protection": 4
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:fire_protection",
+          "lvl": 4
+        }
+      }
+    }
+  }
+}

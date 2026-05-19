@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:pink_petals",
+    "minecraft:pink_petals",
+    "minecraft:pink_petals",
+    "minecraft:pink_petals",
+    "minecraft:pink_petals",
+    "minecraft:pink_petals",
+    "minecraft:pink_petals",
+    "minecraft:pink_petals"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:efficiency": 1
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:efficiency",
+          "lvl": 1
+        }
+      }
+    }
+  }
+}

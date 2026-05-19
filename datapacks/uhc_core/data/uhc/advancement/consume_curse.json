@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "eat_curse": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:purple_dye",
+          "predicates": {
+            "minecraft:custom_data": "{uhc_item:\"curse\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "uhc:spell_curse"
+  }
+}

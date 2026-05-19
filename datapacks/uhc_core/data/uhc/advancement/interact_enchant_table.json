@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "click_enchanting_table": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "minecraft:enchanting_table"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "uhc:enchant_table_explode"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:blaze_rod", "minecraft:blaze_rod", "minecraft:magma_block"],
+  "result": { "id": "minecraft:blaze_spawn_egg", "count": 1 }
+}

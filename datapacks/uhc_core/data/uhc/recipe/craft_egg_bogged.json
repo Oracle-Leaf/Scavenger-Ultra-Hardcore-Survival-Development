@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:skeleton_spawn_egg",
+    ["minecraft:brown_mushroom", "minecraft:red_mushroom"],
+    "minecraft:lily_pad"
+  ],
+  "result": { "id": "minecraft:bogged_spawn_egg", "count": 1 }
+}

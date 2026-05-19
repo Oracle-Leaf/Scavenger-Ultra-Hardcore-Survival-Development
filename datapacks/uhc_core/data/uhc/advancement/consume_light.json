@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "eat_light": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:yellow_dye",
+          "predicates": {
+            "minecraft:custom_data": "{uhc_item:\"light\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "uhc:spell_light"
+  }
+}

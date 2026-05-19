@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:golden_carrot",
+    "minecraft:glistering_melon_slice",
+    "minecraft:golden_apple",
+    "minecraft:glow_berries"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:power": 3
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:power",
+          "lvl": 3
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#minecraft:leaves", "#minecraft:leaves",
+    "#minecraft:leaves", "#minecraft:leaves",
+    "#minecraft:leaves", "#minecraft:leaves",
+    "#minecraft:leaves", "#minecraft:leaves",
+    "minecraft:gunpowder"
+  ],
+  "result": {
+    "id": "minecraft:creeper_spawn_egg",
+    "count": 1
+  }
+}

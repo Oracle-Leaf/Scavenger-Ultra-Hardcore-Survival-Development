@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "eat_turtle": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:green_dye",
+          "predicates": {
+            "minecraft:custom_data": "{uhc_item:\"turtle\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "uhc:spell_turtle"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:vine",
+    "minecraft:vine",
+    "minecraft:vine",
+    "minecraft:vine"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:thorns": 1
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:thorns",
+          "lvl": 1
+        }
+      }
+    }
+  }
+}

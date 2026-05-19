@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:potion",
+    ["minecraft:armadillo_scute", "minecraft:turtle_scute"],
+    ["minecraft:armadillo_scute", "minecraft:turtle_scute"],
+    ["minecraft:armadillo_scute", "minecraft:turtle_scute"],
+    ["minecraft:armadillo_scute", "minecraft:turtle_scute"]
+  ],
+  "result": {
+    "id": "minecraft:potion",
+    "components": { "minecraft:potion_contents": { "potion": "minecraft:turtle_master" } }
+  }
+}

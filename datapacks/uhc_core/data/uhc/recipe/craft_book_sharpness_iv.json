@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:obsidian",
+    "minecraft:crying_obsidian",
+    "minecraft:netherrack",
+    "minecraft:magma_block",
+    "minecraft:bone_block",
+    "minecraft:calcite",
+    "minecraft:amethyst_block",
+    "minecraft:dripstone_block"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:sharpness": 4
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:sharpness",
+          "lvl": 4
+        }
+      }
+    }
+  }
+}

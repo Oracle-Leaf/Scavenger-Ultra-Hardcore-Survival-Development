@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "click_anvil": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:anvil",
+                  "minecraft:chipped_anvil",
+                  "minecraft:damaged_anvil"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "uhc:anvil_explode"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:breeze_rod", "minecraft:breeze_rod", "minecraft:breeze_rod", "minecraft:breeze_rod",
+    "minecraft:powder_snow_bucket", "minecraft:powder_snow_bucket",
+    "minecraft:powder_snow_bucket", "minecraft:powder_snow_bucket",
+    "minecraft:crying_obsidian"
+  ],
+  "result": { "id": "minecraft:netherite_ingot", "count": 2 }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:brush",
+    "minecraft:crafting_table",
+    "minecraft:loom",
+    "minecraft:cartography_table"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:silk_touch": 1
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:silk_touch",
+          "lvl": 1
+        }
+      }
+    }
+  }
+}

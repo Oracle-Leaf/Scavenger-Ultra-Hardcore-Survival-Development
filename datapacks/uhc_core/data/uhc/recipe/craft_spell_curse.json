@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:dead_bush" ,
+    "minecraft:dead_brain_coral" ,
+    "minecraft:pale_moss_carpet" ,
+    "minecraft:short_grass" ,
+    "minecraft:pale_oak_sapling" 
+    ],
+  "result": {
+    "id": "minecraft:purple_dye",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": { "uhc_item": "curse" },
+      "minecraft:food": { "nutrition": 0, "saturation": 0, "can_always_eat": true },
+      "minecraft:consumable": { "consume_seconds": 0, "has_consume_particles": false },
+      "minecraft:item_name": "{\"text\":\"诅咒\",\"color\":\"dark_purple\",\"italic\":false}"
+    }
+  }
+}

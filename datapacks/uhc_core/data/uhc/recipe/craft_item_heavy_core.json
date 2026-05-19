@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#Y#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:iron_block",
+    "Y": "minecraft:lodestone"
+  },
+  "result": { "id": "minecraft:heavy_core", "count": 1 }
+}

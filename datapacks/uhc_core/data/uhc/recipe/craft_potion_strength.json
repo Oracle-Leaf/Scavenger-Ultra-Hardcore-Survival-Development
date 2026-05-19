@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:potion",
+    "minecraft:cocoa_beans", "minecraft:cocoa_beans", "minecraft:cocoa_beans", "minecraft:cocoa_beans",
+    "minecraft:sugar", "minecraft:sugar", "minecraft:sugar", "minecraft:sugar"
+  ],
+  "result": {
+    "id": "minecraft:potion",
+    "components": { "minecraft:potion_contents": { "potion": "minecraft:strength" } }
+  }
+}

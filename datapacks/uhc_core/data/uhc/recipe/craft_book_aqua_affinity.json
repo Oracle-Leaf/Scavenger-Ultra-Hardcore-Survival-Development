@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:sea_pickle"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:aqua_affinity": 1
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:aqua_affinity",
+          "lvl": 1
+        }
+      }
+    }
+  }
+}

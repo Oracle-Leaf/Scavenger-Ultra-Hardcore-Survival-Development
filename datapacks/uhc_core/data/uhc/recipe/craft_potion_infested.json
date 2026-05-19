@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["RRR", "RWR", "RRR"],
+  "key": {
+    "R": "minecraft:stone",
+    "W": "minecraft:potion"
+  },
+  "result": {
+    "id": "minecraft:potion",
+    "components": { "minecraft:potion_contents": { "potion": "minecraft:infested" } }
+  }
+}

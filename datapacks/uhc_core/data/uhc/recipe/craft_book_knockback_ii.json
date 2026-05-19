@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:goat_horn"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:knockback": 2
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:knockback",
+          "lvl": 2
+        }
+      }
+    }
+  }
+}

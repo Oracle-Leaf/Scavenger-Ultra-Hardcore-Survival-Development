@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "key": {
+    "#":  "minecraft:echo_shard" ,
+    "X":  "minecraft:ender_pearl" 
+  },
+  "result": {
+    "id": "minecraft:black_dye",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": { "uhc_item": "conspiracy" },
+      "minecraft:food": { "nutrition": 0, "saturation": 0, "can_always_eat": true },
+      "minecraft:consumable": { "consume_seconds": 0, "has_consume_particles": false },
+      "minecraft:item_name": "{\"text\":\"阴谋\",\"color\":\"dark_gray\",\"italic\":false}"
+    }
+  }
+}

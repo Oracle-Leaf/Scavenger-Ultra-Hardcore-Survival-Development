@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:water_bucket",
+    "minecraft:water_bucket",
+    "minecraft:water_bucket",
+    "minecraft:water_bucket",
+    "minecraft:water_bucket",
+    "minecraft:water_bucket",
+    "minecraft:red_sand",
+    "minecraft:red_sand"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:blast_protection": 4
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:blast_protection",
+          "lvl": 4
+        }
+      }
+    }
+  }
+}

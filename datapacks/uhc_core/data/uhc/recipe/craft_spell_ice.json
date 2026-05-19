@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#E#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:ice" ,
+    "E": "minecraft:experience_bottle"
+  },
+  "result": {
+    "id": "minecraft:light_blue_dye",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": { "uhc_item": "ice_spike" },
+      "minecraft:food": { "nutrition": 0, "saturation": 0, "can_always_eat": true },
+      "minecraft:consumable": { "consume_seconds": 0, "has_consume_particles": false },
+      "minecraft:item_name": "{\"text\":\"冰刺\",\"color\":\"aqua\",\"italic\":false}"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "eat_voodoo": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:lime_dye",
+          "predicates": {
+            "minecraft:custom_data": "{uhc_item:\"voodoo\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "uhc:spell_voodoo"
+  }
+}

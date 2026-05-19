@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:skeleton_spawn_egg", "minecraft:iron_chain", "minecraft:snow_block"],
+  "result": { "id": "minecraft:stray_spawn_egg", "count": 1 }
+}

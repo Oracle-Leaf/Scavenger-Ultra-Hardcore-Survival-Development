@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:slime_block",
+    "minecraft:slime_block"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:feather_falling": 4
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:feather_falling",
+          "lvl": 4
+        }
+      }
+    }
+  }
+}

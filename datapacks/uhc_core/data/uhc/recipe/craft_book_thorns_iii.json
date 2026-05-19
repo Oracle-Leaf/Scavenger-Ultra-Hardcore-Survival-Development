@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:cactus_flower",
+    "minecraft:spore_blossom",
+    "minecraft:closed_eyeblossom",
+    "minecraft:flowering_azalea"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:thorns": 3
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:thorns",
+          "lvl": 3
+        }
+      }
+    }
+  }
+}

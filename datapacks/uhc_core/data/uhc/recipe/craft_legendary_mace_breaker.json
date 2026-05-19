@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:mace",
+    "minecraft:bell",
+    "minecraft:goat_horn",
+    [
+      "minecraft:music_disc_13",
+      "minecraft:music_disc_cat",
+      "minecraft:music_disc_blocks",
+      "minecraft:music_disc_chirp",
+      "minecraft:music_disc_far",
+      "minecraft:music_disc_mall",
+      "minecraft:music_disc_mellohi",
+      "minecraft:music_disc_stal",
+      "minecraft:music_disc_strad",
+      "minecraft:music_disc_ward",
+      "minecraft:music_disc_11",
+      "minecraft:music_disc_wait",
+      "minecraft:music_disc_pigstep",
+      "minecraft:music_disc_otherside",
+      "minecraft:music_disc_5",
+      "minecraft:music_disc_relic",
+      "minecraft:music_disc_creator",
+      "minecraft:music_disc_creator_music_box",
+      "minecraft:music_disc_precipice"
+    ],
+    "minecraft:anvil"
+  ],
+  "result": {
+    "id": "minecraft:mace",
+    "components": {
+      "minecraft:custom_name": "{\"text\":\"Unmaker\",\"color\":\"dark_gray\",\"italic\":false}",
+      "minecraft:enchantments": {
+        "minecraft:density": 5,
+        "minecraft:breach": 4,
+        "minecraft:wind_burst": 3
+      }
+    }
+  }
+}

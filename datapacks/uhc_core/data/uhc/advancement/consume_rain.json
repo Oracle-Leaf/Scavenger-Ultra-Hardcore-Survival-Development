@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "eat_rain": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:blue_dye",
+          "predicates": {
+            "minecraft:custom_data": "{uhc_item:\"rain_prayer\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "uhc:spell_rain"
+  }
+}

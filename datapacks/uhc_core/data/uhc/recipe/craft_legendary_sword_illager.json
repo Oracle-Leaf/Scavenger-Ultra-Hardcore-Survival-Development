@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:stone_sword", "minecraft:white_banner", "minecraft:goat_horn"],
+  "result": {
+    "id": "minecraft:stone_sword",
+    "components": {
+      "minecraft:custom_name": "{\"text\":\"Catastrophy\",\"color\":\"dark_red\",\"italic\":false}",
+      "minecraft:enchantments": {
+        "minecraft:looting": 3,
+        "minecraft:sweeping_edge": 3,
+        "minecraft:fire_aspect": 2,
+        "minecraft:unbreaking": 3
+      }
+    }
+  }
+}

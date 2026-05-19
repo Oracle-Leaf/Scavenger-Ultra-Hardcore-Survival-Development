@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:iron_sword",
+    "minecraft:wind_charge",
+    "minecraft:feather", "minecraft:feather", "minecraft:feather"
+  ],
+  "result": { "id": "minecraft:vex_spawn_egg", "count": 1 }
+}

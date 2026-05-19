@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:gunpowder",
+    "minecraft:charcoal",
+    "minecraft:coal",
+    "minecraft:blaze_powder",
+    "minecraft:fire_charge",
+    "minecraft:lava_bucket",
+    "minecraft:flint",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:flame": 1
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:flame",
+          "lvl": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "port": 57844,
+  "allow-host-cheat": true,
+  "max-players": 8,
+  "gamemode": "creative",
+  "motd": "ORACLE_LEAF - Scavenger UHC",
+  "allow-everyone-cheat": false,
+  "enforce-whitelist": false,
+  "enable-upnp": true,
+  "online-mode": false,
+  "enable-uuid-fixer": false,
+  "pvp": true,
+  "get-public-ip": true,
+  "remove-player-reporting": false
+}

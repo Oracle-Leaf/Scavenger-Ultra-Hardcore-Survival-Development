@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:ice",
+    "minecraft:ice",
+    "minecraft:ice",
+    "minecraft:ice",
+    "minecraft:lily_pad",
+    "minecraft:lily_pad",
+    "minecraft:lily_pad",
+    "minecraft:lily_pad"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:frost_walker": 2
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:frost_walker",
+          "lvl": 2
+        }
+      }
+    }
+  }
+}

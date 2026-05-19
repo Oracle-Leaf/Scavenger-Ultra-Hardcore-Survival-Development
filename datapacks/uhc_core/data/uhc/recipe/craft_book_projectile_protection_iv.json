@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:copper_grate",
+    "minecraft:copper_grate",
+    "minecraft:copper_grate",
+    "minecraft:copper_grate",
+    "minecraft:copper_grate",
+    "minecraft:copper_grate",
+    "minecraft:honeycomb",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:projectile_protection": 4
+      },
+      "minecraft:custom_data": {
+        "uhc_enchant": {
+          "id": "minecraft:projectile_protection",
+          "lvl": 4
+        }
+      }
+    }
+  }
+}
