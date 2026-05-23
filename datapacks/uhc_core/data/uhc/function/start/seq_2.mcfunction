@@ -44,16 +44,16 @@ give @a stone_shovel[minecraft:enchantments={'minecraft:efficiency':2}] 1
 # ==========================================
 
 #为红色团队发放 10 个红色潜影盒
-execute as @a[team=red] run give @s minecraft:red_shulker_box 10
+execute as @a[team=red] run give @s minecraft:red_shulker_box 5
 
 #为蓝色团队发放 10 个蓝色潜影盒
-execute as @a[team=blue] run give @s minecraft:blue_shulker_box 10
+execute as @a[team=blue] run give @s minecraft:blue_shulker_box 5
 
 #为绿色团队发放 10 个绿色潜影盒
-execute as @a[team=green] run give @s minecraft:green_shulker_box 10
+execute as @a[team=green] run give @s minecraft:green_shulker_box 5
 
 #为黄色团队发放 10 个黄色潜影盒
-execute as @a[team=yellow] run give @s minecraft:yellow_shulker_box 10
+execute as @a[team=yellow] run give @s minecraft:yellow_shulker_box 5
 
 # 5. 卸载探路者区块并销毁实体，释放服务器性能
 execute as @e[tag=pathfinder] at @s run forceload remove ~ ~
