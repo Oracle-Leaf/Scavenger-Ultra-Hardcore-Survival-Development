@@ -7,6 +7,6 @@
   },
   "result": {
     "id": "minecraft:potion",
-    "components": { "minecraft:potion_contents": { "potion": "minecraft:infested" } }
+    "components": { "minecraft:potion_contents": { "potion": "minecraft:infested" }, "minecraft:max_stack_size": 64 }
   }
 }

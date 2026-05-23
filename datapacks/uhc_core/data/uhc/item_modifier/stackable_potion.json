@@ -1,0 +1,13 @@
+{
+  "function": "minecraft:set_components",
+  "conditions": [
+    {
+      "condition": "minecraft:match_components",
+      "component": "minecraft:potion_contents",
+      "predicate": {}
+    }
+  ],
+  "components": {
+    "minecraft:max_stack_size": 64
+  }
+}

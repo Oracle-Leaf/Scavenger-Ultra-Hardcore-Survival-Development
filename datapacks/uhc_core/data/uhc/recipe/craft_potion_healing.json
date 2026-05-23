@@ -3,6 +3,6 @@
   "ingredients": ["minecraft:potion", "minecraft:glistering_melon_slice"],
   "result": {
     "id": "minecraft:potion",
-    "components": { "minecraft:potion_contents": { "potion": "minecraft:healing" } }
+    "components": { "minecraft:potion_contents": { "potion": "minecraft:healing" }, "minecraft:max_stack_size": 64 }
   }
 }
