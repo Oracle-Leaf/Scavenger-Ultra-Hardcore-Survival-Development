@@ -9,5 +9,6 @@ function uhc:game/death_check
 
 # 2. 性能优化：使用计时器，每 20 ticks (1秒) 执行一次胜利判定，没必要每刻都算
 execute if score Global game_timer matches 20.. run function uhc:game/win_check
+execute if score Global game_timer matches 20.. run function uhc:game/stack_check
 execute if score Global game_timer matches 20.. run scoreboard players set Global game_timer 0
 scoreboard players add Global game_timer 1
